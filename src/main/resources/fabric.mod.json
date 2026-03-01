@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraft-blinds",
+  "version": "${version}",
+  "name": "Minecraft Blinds",
+  "description": "Adds functional blinds (Jalousien) that can be placed on windows and opened/closed automatically. Future: external API for smart home integration.",
+  "authors": [],
+  "contact": {
+    "sources": "https://github.com/YOUR_USERNAME/minecraft-blinds"
+  },
+  "license": "MIT",
+  "icon": "assets/minecraft-blinds/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.minecraftblinds.MinecraftBlindsMod"
+    ],
+    "client": [
+      "com.minecraftblinds.client.MinecraftBlindsClient"
+    ]
+  },
+  "mixins": [
+    "minecraft-blinds.mixins.json",
+    {
+      "config": "minecraft-blinds.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

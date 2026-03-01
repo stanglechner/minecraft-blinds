@@ -1,0 +1,27 @@
+# gradle
+.gradle/
+build/
+out/
+classes/
+
+# IDEs
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+*.launch
+.classpath
+.project
+.settings/
+
+# fabric
+run/
+remappedSrc/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Other
+*.log

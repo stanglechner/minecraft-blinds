@@ -1,0 +1,6 @@
+{
+  "block.minecraft-blinds.blind_block": "Jalousie",
+  "block.minecraft-blinds.blind_block.tooltip.open": "Geöffnet",
+  "block.minecraft-blinds.blind_block.tooltip.closed": "Geschlossen",
+  "itemGroup.minecraft-blinds.general": "Jalousien"
+}

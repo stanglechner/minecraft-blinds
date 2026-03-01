@@ -1,0 +1,6 @@
+{
+  "block.minecraft-blinds.blind_block": "Blind",
+  "block.minecraft-blinds.blind_block.tooltip.open": "Open",
+  "block.minecraft-blinds.blind_block.tooltip.closed": "Closed",
+  "itemGroup.minecraft-blinds.general": "Blinds"
+}
